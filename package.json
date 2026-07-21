@@ -1,0 +1,19 @@
+{
+  "name": "qa-takehome",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "prettier": "^3.9.5",
+    "serve": "^14.2.6",
+    "typescript": "^7.0.2"
+  }
+}

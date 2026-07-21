@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <span id="nav-store" class="nav-link" role="button">Shop</span>
+      <span id="nav-cart" class="nav-link" role="button">Cart (<span id="cart-badge">0</span>)</span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Store -->
+    <section id="view-store">
+      <h1>Shop</h1>
+      <div id="product-list" class="grid"></div>
+    </section>
+
+    <!-- Cart -->
+    <section id="view-cart" style="display:none">
+      <h1>Your Cart</h1>
+      <div id="cart-items"></div>
+      <div class="discount-box">
+        <input id="discount-input" type="text" placeholder="Discount code" />
+        <div id="apply-discount" class="btn" role="button">Apply</div>
+        <span id="discount-msg"></span>
+      </div>
+      <div id="summary"></div>
+      <div id="go-checkout" class="btn primary" role="button">Checkout</div>
+    </section>
+
+    <!-- Checkout -->
+    <section id="view-checkout" style="display:none">
+      <h1>Checkout</h1>
+      <div class="field">
+        <input id="name" type="text" placeholder="Full name" />
+      </div>
+      <div class="field">
+        <input id="email" type="text" placeholder="Email" />
+      </div>
+      <div class="field">
+        <input id="gift" type="text" placeholder="Gift message (optional)" />
+      </div>
+      <span id="checkout-msg"></span>
+      <div id="place-order" class="btn primary" role="button">Place order</div>
+    </section>
+
+    <!-- Confirmation -->
+    <section id="view-confirm" style="display:none">
+      <div id="confirm-body"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
